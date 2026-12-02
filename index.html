@@ -1,0 +1,1740 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html lang="en-US">
+<!--<![endif]-->
+<head>
+	<meta charset="UTF-8" />
+			
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<link rel="pingback" href="./xmlrpc.php" />
+
+		<!--[if lt IE 9]>
+	<script src="./wp-content/themes/Divi/js/html5.js" type="text/javascript"></script>
+	<![endif]-->
+
+	<script type="text/javascript">
+		document.documentElement.className = 'js';
+	</script>
+
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><style id="et-divi-open-sans-inline-css">/* Original: https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800&#038;subset=latin,latin-ext&#038;display=swap *//* User Agent: Mozilla/5.0 (Unknown; Linux x86_64) AppleWebKit/538.1 (KHTML, like Gecko) Safari/538.1 Daum/4.1 */@font-face {font-family: 'Open Sans';font-style: italic;font-weight: 300;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWV4exQ.ttf) format('truetype');}@font-face {font-family: 'Open Sans';font-style: italic;font-weight: 400;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkWV4exQ.ttf) format('truetype');}@font-face {font-family: 'Open Sans';font-style: italic;font-weight: 600;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjWV4exQ.ttf) format('truetype');}@font-face {font-family: 'Open Sans';font-style: italic;font-weight: 700;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjWV4exQ.ttf) format('truetype');}@font-face {font-family: 'Open Sans';font-style: italic;font-weight: 800;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjWV4exQ.ttf) format('truetype');}@font-face {font-family: 'Open Sans';font-style: normal;font-weight: 300;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4uaVc.ttf) format('truetype');}@font-face {font-family: 'Open Sans';font-style: normal;font-weight: 400;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4uaVc.ttf) format('truetype');}@font-face {font-family: 'Open Sans';font-style: normal;font-weight: 600;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4uaVc.ttf) format('truetype');}@font-face {font-family: 'Open Sans';font-style: normal;font-weight: 700;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4uaVc.ttf) format('truetype');}@font-face {font-family: 'Open Sans';font-style: normal;font-weight: 800;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1x4uaVc.ttf) format('truetype');}/* User Agent: Mozilla/5.0 (Windows NT 6.1; WOW64; rv:27.0) Gecko/20100101 Firefox/27.0 */@font-face {font-family: 'Open Sans';font-style: italic;font-weight: 300;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWV4exg.woff) format('woff');}@font-face {font-family: 'Open Sans';font-style: italic;font-weight: 400;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkWV4exg.woff) format('woff');}@font-face {font-family: 'Open Sans';font-style: italic;font-weight: 600;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjWV4exg.woff) format('woff');}@font-face {font-family: 'Open Sans';font-style: italic;font-weight: 700;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjWV4exg.woff) format('woff');}@font-face {font-family: 'Open Sans';font-style: italic;font-weight: 800;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjWV4exg.woff) format('woff');}@font-face {font-family: 'Open Sans';font-style: normal;font-weight: 300;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4uaVQ.woff) format('woff');}@font-face {font-family: 'Open Sans';font-style: normal;font-weight: 400;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4uaVQ.woff) format('woff');}@font-face {font-family: 'Open Sans';font-style: normal;font-weight: 600;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4uaVQ.woff) format('woff');}@font-face {font-family: 'Open Sans';font-style: normal;font-weight: 700;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4uaVQ.woff) format('woff');}@font-face {font-family: 'Open Sans';font-style: normal;font-weight: 800;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1x4uaVQ.woff) format('woff');}/* User Agent: Mozilla/5.0 (Windows NT 6.3; rv:39.0) Gecko/20100101 Firefox/39.0 */@font-face {font-family: 'Open Sans';font-style: italic;font-weight: 300;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWV4ewA.woff2) format('woff2');}@font-face {font-family: 'Open Sans';font-style: italic;font-weight: 400;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkWV4ewA.woff2) format('woff2');}@font-face {font-family: 'Open Sans';font-style: italic;font-weight: 600;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjWV4ewA.woff2) format('woff2');}@font-face {font-family: 'Open Sans';font-style: italic;font-weight: 700;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjWV4ewA.woff2) format('woff2');}@font-face {font-family: 'Open Sans';font-style: italic;font-weight: 800;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjWV4ewA.woff2) format('woff2');}@font-face {font-family: 'Open Sans';font-style: normal;font-weight: 300;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4uaVI.woff2) format('woff2');}@font-face {font-family: 'Open Sans';font-style: normal;font-weight: 400;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4uaVI.woff2) format('woff2');}@font-face {font-family: 'Open Sans';font-style: normal;font-weight: 600;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4uaVI.woff2) format('woff2');}@font-face {font-family: 'Open Sans';font-style: normal;font-weight: 700;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4uaVI.woff2) format('woff2');}@font-face {font-family: 'Open Sans';font-style: normal;font-weight: 800;font-stretch: normal;font-display: swap;src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1x4uaVI.woff2) format('woff2');}</style><link rel='preload' href='./wp-content/uploads/complianz/css/banner-1-optin.css?v=105' as='style' />
+<link rel='preload' href='./wp-content/uploads/complianz/css/banner-1-optout.css?v=105' as='style' />
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<!-- Google tag (gtag.js) consent mode dataLayer added by Site Kit -->
+<script id="google_gtagjs-js-consent-mode-data-layer">
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {"ad_personalization":"denied","ad_storage":"denied","ad_user_data":"denied","analytics_storage":"denied","functionality_storage":"denied","security_storage":"denied","personalization_storage":"denied","region":["AT","BE","BG","CH","CY","CZ","DE","DK","EE","ES","FI","FR","GB","GR","HR","HU","IE","IS","IT","LI","LT","LU","LV","MT","NL","NO","PL","PT","RO","SE","SI","SK"],"wait_for_update":500});
+window._googlesitekitConsentCategoryMap = {"statistics":["analytics_storage"],"marketing":["ad_storage","ad_user_data","ad_personalization"],"functional":["functionality_storage","security_storage"],"preferences":["personalization_storage"]};
+window._googlesitekitConsents = {"ad_personalization":"denied","ad_storage":"denied","ad_user_data":"denied","analytics_storage":"denied","functionality_storage":"denied","security_storage":"denied","personalization_storage":"denied","region":["AT","BE","BG","CH","CY","CZ","DE","DK","EE","ES","FI","FR","GB","GR","HR","HU","IE","IS","IT","LI","LT","LU","LV","MT","NL","NO","PL","PT","RO","SE","SI","SK"],"wait_for_update":500};
+</script>
+<!-- End Google tag (gtag.js) consent mode dataLayer added by Site Kit -->
+<script type="text/javascript">
+			let jqueryParams=[],jQuery=function(r){return jqueryParams=[...jqueryParams,r],jQuery},$=function(r){return jqueryParams=[...jqueryParams,r],$};window.jQuery=jQuery,window.$=jQuery;let customHeadScripts=!1;jQuery.fn=jQuery.prototype={},$.fn=jQuery.prototype={},jQuery.noConflict=function(r){if(window.jQuery)return jQuery=window.jQuery,$=window.jQuery,customHeadScripts=!0,jQuery.noConflict},jQuery.ready=function(r){jqueryParams=[...jqueryParams,r]},$.ready=function(r){jqueryParams=[...jqueryParams,r]},jQuery.load=function(r){jqueryParams=[...jqueryParams,r]},$.load=function(r){jqueryParams=[...jqueryParams,r]},jQuery.fn.ready=function(r){jqueryParams=[...jqueryParams,r]},$.fn.ready=function(r){jqueryParams=[...jqueryParams,r]};</script>
+	<!-- This site is optimized with the Yoast SEO Premium plugin v28.9 (Yoast SEO v28.9) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->
+	<title>Hercules Capital | Venture Lending - Growth Capital</title>
+	<meta name="description" content="Hercules Capital is the largest BDC focused on venture lending, celebrating over two decades of empowering innovators. Hercules is the lender of choice for visionary entrepreneurs and their venture capital partners." />
+	<link rel="canonical" href="./" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Home" />
+	<meta property="og:url" content="./" />
+	<meta property="og:site_name" content="Hercules Capital" />
+	<meta property="article:modified_time" content="2026-10-29T20:20:15+00:00" />
+	<meta property="og:image" content="https://www.htgc.com/wp-content/uploads/2024/06/Hercules-Capital-page-image.png" />
+	<meta property="og:image:width" content="600" />
+	<meta property="og:image:height" content="600" />
+	<meta property="og:image:type" content="image/png" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/www.htgc.com\/","url":"https:\/\/www.htgc.com\/","name":"Hercules Capital | Venture Lending - Growth Capital","isPartOf":{"@id":"https:\/\/www.htgc.com\/#website"},"about":{"@id":"https:\/\/www.htgc.com\/#organization"},"primaryImageOfPage":{"@id":"https:\/\/www.htgc.com\/#primaryimage"},"image":{"@id":"https:\/\/www.htgc.com\/#primaryimage"},"thumbnailUrl":"https:\/\/www.htgc.com\/wp-content\/uploads\/2024\/06\/Hercules-Capital-page-image.png","datePublished":"2017-01-18T07:09:52+00:00","dateModified":"2026-10-29T20:20:15+00:00","description":"Hercules Capital is the largest BDC focused on venture lending, celebrating over two decades of empowering innovators. Hercules is the lender of choice for visionary entrepreneurs and their venture capital partners.","breadcrumb":{"@id":"https:\/\/www.htgc.com\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.htgc.com\/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/www.htgc.com\/#primaryimage","url":"https:\/\/www.htgc.com\/wp-content\/uploads\/2024\/06\/Hercules-Capital-page-image.png","contentUrl":"https:\/\/www.htgc.com\/wp-content\/uploads\/2024\/06\/Hercules-Capital-page-image.png","width":600,"height":600,"caption":"Hercules Capital logo"},{"@type":"BreadcrumbList","@id":"https:\/\/www.htgc.com\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https:\/\/www.htgc.com\/#website","url":"https:\/\/www.htgc.com\/","name":"Hercules Capital","description":"Empowering Innovators","publisher":{"@id":"https:\/\/www.htgc.com\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.htgc.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/www.htgc.com\/#organization","name":"Hercules Capital","url":"https:\/\/www.htgc.com\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/www.htgc.com\/#\/schema\/logo\/image\/","url":"https:\/\/www.htgc.com\/wp-content\/uploads\/2026\/06\/Hercules-Capital-Logo-696x696-1.png","contentUrl":"https:\/\/www.htgc.com\/wp-content\/uploads\/2026\/06\/Hercules-Capital-Logo-696x696-1.png","width":696,"height":696,"caption":"Hercules Capital"},"image":{"@id":"https:\/\/www.htgc.com\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.linkedin.com\/company\/hercules-capital\/"],"description":"Hercules Capital, Inc. (NYSE: HTGC) is the leading and largest specialty finance company focused on providing senior secured venture growth loans to high-growth, innovative venture capital-backed companies in a broad variety of technology and life sciences industries."}]}</script>
+	<meta name="google-site-verification" content="lhr4KjMU-5mUpcnl7Du6gK4mPoqfM1_D3nrFHpNWcbg" />
+	<!-- / Yoast SEO Premium plugin. -->
+
+
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel='dns-prefetch' href='//kit.fontawesome.com' />
+<link rel="alternate" type="application/rss+xml" title="Hercules Capital &raquo; Feed" href="https://www.htgc.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Hercules Capital &raquo; Comments Feed" href="./comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="./wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.htgc.com%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="./wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.htgc.com%2F&#038;format=xml" />
+<meta content="Hercules Capital v.1.0" name="generator"/><style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 823px;--wp--style--global--wide-size: 1080px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='wp-pagenavi-css' href='./wp-content/plugins/wp-pagenavi/css/wp-pagenavi.css' media='all' />
+<link rel='stylesheet' id='cmplz-general-css' href='./wp-content/plugins/complianz-gdpr-premium/assets/css/cookieblocker.min.css' media='all' />
+<link rel='stylesheet' id='divi-style-parent-css' href='./wp-content/themes/Divi/style-static.min.css' media='all' />
+<link rel='stylesheet' id='divi-style-css' href='./wp-content/themes/hercules-capital/style.css' media='all' />
+<link rel='stylesheet' id='custom-font-css' href='./wp-content/themes/hercules-capital/fonts/fonts.css' media='all' />
+<link rel='stylesheet' id='custom-child-css-css' href='./wp-content/themes/hercules-capital/css/custom-style.css' media='all' />
+<link rel='stylesheet' id='all-css' href='./wp-content/themes/hercules-capital/css/all.css' media='all' />
+<link rel='stylesheet' id='custom-child-tablet-css' href='./wp-content/themes/hercules-capital/css/responsive-tablet.css' media='all' />
+<link rel='stylesheet' id='custom-child-mobile-css' href='./wp-content/themes/hercules-capital/css/responsive-mobile.css' media='all' />
+<script id="jquery-core-js" src="./wp-includes/js/jquery/jquery.min.js"></script>
+<script id="jquery-migrate-js" src="./wp-includes/js/jquery/jquery-migrate.min.js"></script>
+<script id="jquery-js-after">
+jqueryParams.length&&$.each(jqueryParams,function(e,r){if("function"==typeof r){var n=String(r);n.replace("$","jQuery");var a=new Function("return "+n)();$(document).ready(a)}});
+//# sourceURL=jquery-js-after
+</script>
+<script id="get-team-per-category-js-extra">
+var team_per_category = {"ajax_url":"./wp-admin/admin-ajax.php"};
+//# sourceURL=get-team-per-category-js-extra
+</script>
+<script id="get-team-per-category-js" src="./wp-content/themes/hercules-capital/js/team-per-category.js"></script>
+
+<!-- Google tag (gtag.js) snippet added by Site Kit -->
+<!-- Google Analytics snippet added by Site Kit -->
+<!-- Google Analytics gtag.js disabled for local static preview: it triggers aborted /collect requests.
+    Restore by uncommenting: <script id="google_gtagjs-js" src="https://www.googletagmanager.com/gtag/js?id=G-HJPV08KBJX" async></script> -->
+<script id="google_gtagjs-js-after">
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}
+gtag("set","linker",{"domains":["www.htgc.com"]});
+gtag("js", new Date());
+gtag("set", "developer_id.dZTNiMT", true);
+gtag("config", "G-HJPV08KBJX");
+ window._googlesitekit = window._googlesitekit || {}; window._googlesitekit.throttledEvents = []; window._googlesitekit.gtagEvent = (name, data) => { var key = JSON.stringify( { name, data } ); if ( !! window._googlesitekit.throttledEvents[ key ] ) { return; } window._googlesitekit.throttledEvents[ key ] = true; setTimeout( () => { delete window._googlesitekit.throttledEvents[ key ]; }, 5 ); gtag( "event", name, { ...data, event_source: "site-kit", ...( data && data.user_data ? {"developer_id.dZjRkOT":true} : {} ) } ); }; 
+//# sourceURL=google_gtagjs-js-after
+</script>
+<script id="font-awesome-js" src="https://kit.fontawesome.com/9c11862848.js"></script>
+<link rel="https://api.w.org/" href="./wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="./wp-json/wp/v2/pages/36" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="./xmlrpc.php?rsd" />
+<link rel='shortlink' href='./' />
+<meta name="generator" content="Site Kit by Google 1.192.0" />			<style>.cmplz-hidden {
+					display: none !important;
+				}
+
+				/* Sizes the close icon before the banner stylesheet arrives. The
+					same rule is in the generated sheet, and the template carries
+					width/height attributes — but templates/cookiebanner.php is
+					theme-overridable, so a copied template only gets it here. */
+				.cmplz-cookiebanner .cmplz-close svg {
+					width: 20px;
+					height: 20px;
+				}</style>
+				<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" /><link rel="shortcut icon" href="./wp-content/uploads/2017/01/favicon.png" /><script type="text/plain" data-service="google-analytics" data-category="statistics">
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+ 
+  ga('create', 'UA-290519-1', 'auto');
+  ga('send', 'pageview');
+ 
+</script>
+	
+
+<!-- Google Tag Manager disabled for local static preview -->
+<meta name="google-site-verification" content="WJnw1LM8Rr14qhErV4VBZWtdMnzpADUdq34LVTI_OAQ"><style id="et-divi-customizer-global-cached-inline-styles">body,.et_pb_column_1_2 .et_quote_content blockquote cite,.et_pb_column_1_2 .et_link_content a.et_link_main_url,.et_pb_column_1_3 .et_quote_content blockquote cite,.et_pb_column_3_8 .et_quote_content blockquote cite,.et_pb_column_1_4 .et_quote_content blockquote cite,.et_pb_blog_grid .et_quote_content blockquote cite,.et_pb_column_1_3 .et_link_content a.et_link_main_url,.et_pb_column_3_8 .et_link_content a.et_link_main_url,.et_pb_column_1_4 .et_link_content a.et_link_main_url,.et_pb_blog_grid .et_link_content a.et_link_main_url,body .et_pb_bg_layout_light .et_pb_post p,body .et_pb_bg_layout_dark .et_pb_post p{font-size:14px}.et_pb_slide_content,.et_pb_best_value{font-size:15px}.container,.et_pb_row,.et_pb_slider .et_pb_container,.et_pb_fullwidth_section .et_pb_title_container,.et_pb_fullwidth_section .et_pb_title_featured_container,.et_pb_fullwidth_header:not(.et_pb_fullscreen) .et_pb_fullwidth_header_container{max-width:1176px}.et_boxed_layout #page-container,.et_boxed_layout.et_non_fixed_nav.et_transparent_nav #page-container #top-header,.et_boxed_layout.et_non_fixed_nav.et_transparent_nav #page-container #main-header,.et_fixed_nav.et_boxed_layout #page-container #top-header,.et_fixed_nav.et_boxed_layout #page-container #main-header,.et_boxed_layout #page-container .container,.et_boxed_layout #page-container .et_pb_row{max-width:1336px}#main-header,#main-header .nav li ul,.et-search-form,#main-header .et_mobile_menu{background-color:rgba(255,255,255,0.8)}.nav li ul{border-color:#f66536}#top-menu li.current-menu-ancestor>a,#top-menu li.current-menu-item>a,#top-menu li.current_page_item>a{color:#f66536}#main-header{box-shadow:none}.et-fixed-header#main-header{box-shadow:none!important}@media only screen and (min-width:981px){.et_header_style_left #et-top-navigation,.et_header_style_split #et-top-navigation{padding:44px 0 0 0}.et_header_style_left #et-top-navigation nav>ul>li>a,.et_header_style_split #et-top-navigation nav>ul>li>a{padding-bottom:44px}.et_header_style_split .centered-inline-logo-wrap{width:87px;margin:-87px 0}.et_header_style_split .centered-inline-logo-wrap #logo{max-height:87px}.et_pb_svg_logo.et_header_style_split .centered-inline-logo-wrap #logo{height:87px}.et_header_style_centered #top-menu>li>a{padding-bottom:16px}.et_header_style_slide #et-top-navigation,.et_header_style_fullscreen #et-top-navigation{padding:35px 0 35px 0!important}.et_header_style_centered #main-header .logo_container{height:87px}.et-fixed-header #top-menu li.current-menu-ancestor>a,.et-fixed-header #top-menu li.current-menu-item>a,.et-fixed-header #top-menu li.current_page_item>a{color:#f66536!important}}@media only screen and (min-width:1470px){.et_pb_row{padding:29px 0}.et_pb_section{padding:58px 0}.single.et_pb_pagebuilder_layout.et_full_width_page .et_post_meta_wrapper{padding-top:88px}.et_pb_fullwidth_section{padding:0}}.fadein-animated.et-animated{opacity:1;-webkit-animation:fadeIn 1.5s 1 cubic-bezier(0.77,0,.175,2);-moz-animation:fadeIn 1.5s 1 cubic-bezier(0.77,0,.175,2);-o-animation:fadeIn 1.3s 1 cubic-bezier(0.77,0,.175,2);animation:fadeIn 1.3s 1 cubic-bezier(0.77,0,.175,2)}sup{font-size:.5em}@media (min-width:981px){.et_pb_gutters3 .et_pb_column_1_3,.et_pb_gutters3.et_pb_row .et_pb_column_1_3{width:28%!important}}.wp-pagenavi.podcasts-pagination{display:flex;flex-wrap:wrap;column-gap:3.5px;row-gap:10px;justify-content:center;align-items:center}.wp-pagenavi.podcasts-pagination .page{width:auto!important;height:auto!important;padding:15px 25px!important}</style></head>
+
+<body data-cmplz=1 class="home wp-singular page-template-default page page-id-36 wp-theme-Divi wp-child-theme-hercules-capital et_pb_button_helper_class et_transparent_nav et_fixed_nav et_show_nav et_primary_nav_dropdown_animation_fade et_secondary_nav_dropdown_animation_fade et_header_style_left et_pb_footer_columns_1_4__3_4 et_cover_background et_pb_gutter linux et_pb_gutters3 et_pb_pagebuilder_layout et_no_sidebar et_divi_theme et-db">
+
+	<div id="page-container">
+
+	
+	
+		
+		<header id="main-header" data-height-onload="143">
+
+					        <div class="banner-alert-section" style="display:none;">
+		            <div class="banner-content-row clearfix container">
+		                <div class="banner-content-col desc-col">
+		                    <div class="banner-content-wrapper">
+		                        <h4><a href="https://investor.htgc.com/news-events/press-releases/detail/605/hercules-capital-surpasses-4-0-billion-in-annual-debt-and">Hercules Capital Surpasses $4.0 Billion in Annual Debt and Equity Commitments for First Time in History</a></h4>
+		                    </div>
+		                </div>
+		                <a href="#" class="btn-banner-close"><span class="icon">×</span></a>
+		            </div>
+		        </div>
+		    
+
+			<div class="container clearfix et_menu_container">
+							<div class="logo_container">
+					<span class="logo_helper"></span>
+					<a href="./">
+						<img src="./wp-content/uploads/2017/01/hercules-logo-@2x.png" alt="Hercules Capital" id="logo" data-height-percentage="54" />
+					</a>
+				</div>
+				<div id="et-top-navigation" data-height="87" data-fixed-height="40">
+											<nav id="top-menu-nav">
+						<ul id="top-menu" class="nav"><li id="menu-item-179" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-179"><a href="https://www.htgc.com/life-sciences/">Life Sciences</a></li>
+<li id="menu-item-156" class="menu-divider menu-item menu-item-type-post_type menu-item-object-page menu-item-156"><a href="https://www.htgc.com/technology/">Technology</a></li>
+<li id="menu-item-10019" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10019"><a href="https://www.htgc.com/meet-the-team">Meet Our Team</a></li>
+<li id="menu-item-10020" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10020"><a href="https://investor.htgc.com/investor-relations/default.aspx">Investor Relations</a></li>
+<li id="menu-item-180" class="desktop-toggle et_smooth_scroll_disabled menu-item menu-item-type-custom menu-item-object-custom menu-item-180"><a href="#hidden-toggle-menu-wrap"><span class="mobile_menu_bar mobile_menu_bar_toggle"></span><span class="mobile_menu_bar mobile_menu_bar_toggle"></span><span class="mobile_menu_bar mobile_menu_bar_toggle"></span><span class="mobile_menu_bar mobile_menu_bar_toggle"></span></a></li>
+</ul>						</nav>
+					
+					
+					
+					
+					<div id="et_mobile_nav_menu">
+				<div class="mobile_nav closed">
+					<span class="select_page">Select Page</span>
+					<span class="mobile_menu_bar mobile_menu_bar_toggle"></span>
+				</div>
+			</div>
+                    <div class="mobile-toggle-popup">
+                        <div class="desktop-toggle et_smooth_scroll_disabled">
+                            <a href="#hidden-toggle-menu-wrap" class="">
+                                <span class="mobile_menu_bar mobile_menu_bar_toggle"></span>
+                                <span class="mobile_menu_bar mobile_menu_bar_toggle"></span>
+                                <span class="mobile_menu_bar mobile_menu_bar_toggle"></span>
+                                <span class="mobile_menu_bar mobile_menu_bar_toggle"></span>
+                            </a>
+                        </div>
+                    </div>
+				</div> <!-- #et-top-navigation -->
+			</div> <!-- .container -->
+			<div class="et_search_outer">
+				<div class="container et_search_form_container">
+					<form role="search" method="get" class="et-search-form" action="./">
+					<input type="search" class="et-search-field" placeholder="Search &hellip;" value="" name="s" title="Search for:" />					</form>
+					<span class="et_close_search_field"></span>
+				</div>
+			</div>
+            <div class="popup-holder">
+                <div id="hidden-toggle-menu-wrap" class="header-hidden-toggle-menu mfp-with-anim">
+                    <div class="container clearfix">
+                        <ul id="hidden-main-menu-mobile" class="hidden-main-menu-mobile-wrap menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-179"><a href="https://www.htgc.com/life-sciences/">Life Sciences</a></li>
+<li class="menu-divider menu-item menu-item-type-post_type menu-item-object-page menu-item-156"><a href="https://www.htgc.com/technology/">Technology</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10019"><a href="https://www.htgc.com/meet-the-team">Meet Our Team</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10020"><a href="https://investor.htgc.com/investor-relations/default.aspx">Investor Relations</a></li>
+<li class="desktop-toggle et_smooth_scroll_disabled menu-item menu-item-type-custom menu-item-object-custom menu-item-180"><a href="#hidden-toggle-menu-wrap"><span class="mobile_menu_bar mobile_menu_bar_toggle"></span><span class="mobile_menu_bar mobile_menu_bar_toggle"></span><span class="mobile_menu_bar mobile_menu_bar_toggle"></span><span class="mobile_menu_bar mobile_menu_bar_toggle"></span></a></li>
+</ul><ul id="hidden-toggle-menu-wrap" class="menu"><li id="menu-item-306" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-306"><a href="https://www.htgc.com/about/">About</a></li>
+<li id="menu-item-2370" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2370"><a href="https://www.htgc.com/portfolio/">Portfolio</a></li>
+<li id="menu-item-2592" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2592"><a href="https://investor.htgc.com/news-events/press-releases/">Press Releases</a></li>
+<li id="menu-item-10069" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10069"><a href="https://herculescapital.seiinvestorportal.com/coreauth/login">LP Portal</a></li>
+<li id="menu-item-5305" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-5305"><a href="https://www.htgc.com/category/podcast/">Podcast</a></li>
+<li id="menu-item-1814" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1814"><a href="https://www.htgc.com/careers/">Careers</a></li>
+<li id="menu-item-1815" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1815"><a href="https://www.htgc.com/giving-back/">Giving Back</a></li>
+<li id="menu-item-2344" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2344"><a href="https://www.htgc.com/contact-us/">Contact Us</a></li>
+</ul>					<button title="Close (Esc)" type="button" class="mfp-close custom-mfp-close">×</button>
+                    </div>
+                </div>
+            </div>
+
+			
+		</header> <!-- #main-header -->
+
+		<div id="et-main-area">
+<div id="main-content">
+
+
+			
+				<article id="post-36" class="post-36 page type-page status-publish has-post-thumbnail hentry">
+
+				
+					<div class="entry-content">
+					<div class="et-l et-l--post">
+			<div class="et_builder_inner_content et_pb_gutters3">
+		<div class="et_pb_section et_pb_section_1 homepage-fw-slider et_pb_fullwidth_section et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_fullwidth_slider_0 et_pb_slider">
+				<div class="et_pb_slides">
+					<div class="et_pb_slide et_pb_slide_0 et_pb_bg_layout_dark et_pb_media_alignment_center et-pb-active-slide" data-slide-id="et_pb_slide_0">
+				
+				
+				<div class="et_pb_container clearfix">
+					<div class="et_pb_slider_container_inner">
+						
+						<div class="et_pb_slide_description">
+							<h2 class="et_pb_slide_title"><a href="https://www.htgc.com/meet-the-team/">Empowering Innovators</a></h2>
+							<div class="et_pb_button_wrapper"><a class="et_pb_button et_pb_more_button" href="https://www.htgc.com/meet-the-team/">Meet Our Team</a></div>
+						</div>
+					</div>
+				</div>
+				
+				
+				
+			</div>
+			<div class="et_pb_slide et_pb_slide_1 et_pb_bg_layout_dark et_pb_media_alignment_center" data-slide-id="et_pb_slide_1">
+				
+				
+				<div class="et_pb_container clearfix">
+					<div class="et_pb_slider_container_inner">
+						
+						<div class="et_pb_slide_description">
+							<h2 class="et_pb_slide_title"><a href="https://www.htgc.com/about/">Empowering Innovators</a></h2>
+							<div class="et_pb_button_wrapper"><a class="et_pb_button et_pb_more_button" href="https://www.htgc.com/about/">Learn About Our Story</a></div>
+						</div>
+					</div>
+				</div>
+				
+				
+				
+			</div>
+			<div class="et_pb_slide et_pb_slide_2 et_pb_bg_layout_dark et_pb_media_alignment_center" data-slide-id="et_pb_slide_2">
+				
+				
+				<div class="et_pb_container clearfix">
+					<div class="et_pb_slider_container_inner">
+						
+						<div class="et_pb_slide_description">
+							<h2 class="et_pb_slide_title"><a href="https://www.htgc.com/category/podcast/">Empowering Innovators</a></h2>
+							<div class="et_pb_button_wrapper"><a class="et_pb_button et_pb_more_button" href="https://www.htgc.com/category/podcast/">Listen to Our Podcast</a></div>
+						</div>
+					</div>
+				</div>
+				
+				
+				
+			</div>
+			
+				</div>
+				
+			</div>
+			
+				
+				
+			</div><div class="et_pb_section et_pb_section_2 homepage-slider-control-blurbs et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_0 blurb-row">
+				<div class="et_pb_column et_pb_column_1_3 et_pb_column_0  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div id="blurb-1" class="et_pb_module et_pb_blurb et_pb_blurb_0 blurb active  et_pb_text_align_left  et_pb_blurb_position_top et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_blurb_content">
+					<div class="et_pb_main_blurb_image"><span class="et_pb_image_wrap et_pb_only_image_mode_wrap"><img loading="lazy" decoding="async" width="160" height="160" src="./wp-content/uploads/2022/01/Hercules-Team-1.png" alt="" srcset="./wp-content/uploads/2022/01/Hercules-Team-1.png 160w, https://www.htgc.com/wp-content/uploads/2022/01/Hercules-Team-1-150x150.png 150w" sizes="(max-width: 160px) 100vw, 160px" class="et-waypoint et_pb_animation_top et_pb_animation_top_tablet et_pb_animation_top_phone wp-image-5368" /></span></div>
+					<div class="et_pb_blurb_container">
+						<h4 class="et_pb_module_header"><span>Hercules Team</span></h4>
+						<div class="et_pb_blurb_description">We are dedicated to delivering creative, flexible solutions.</div>
+					</div>
+				</div>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_3 et_pb_column_1  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div id="blurb-2" class="et_pb_module et_pb_blurb et_pb_blurb_1 blurb  et_pb_text_align_left  et_pb_blurb_position_top et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_blurb_content">
+					<div class="et_pb_main_blurb_image"><span class="et_pb_image_wrap et_pb_only_image_mode_wrap"><img loading="lazy" decoding="async" width="160" height="160" src="./wp-content/uploads/2024/05/Hercules-20th-Web-Icon.png" alt="" srcset="./wp-content/uploads/2024/05/Hercules-20th-Web-Icon.png 160w, https://www.htgc.com/wp-content/uploads/2024/05/Hercules-20th-Web-Icon-150x150.png 150w" sizes="(max-width: 160px) 100vw, 160px" class="et-waypoint et_pb_animation_top et_pb_animation_top_tablet et_pb_animation_top_phone wp-image-9030" /></span></div>
+					<div class="et_pb_blurb_container">
+						<h4 class="et_pb_module_header"><span>20+ Years of Expertise</span></h4>
+						<div class="et_pb_blurb_description"><p>Find out how we help companies achieve their goals.</p></div>
+					</div>
+				</div>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_3 et_pb_column_2  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div id="blurb-3" class="et_pb_module et_pb_blurb et_pb_blurb_2 blurb  et_pb_text_align_left  et_pb_blurb_position_top et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_blurb_content">
+					<div class="et_pb_main_blurb_image"><span class="et_pb_image_wrap et_pb_only_image_mode_wrap"><img loading="lazy" decoding="async" width="160" height="160" src="./wp-content/uploads/2022/01/Ventured-Podcast-1.png" alt="" srcset="./wp-content/uploads/2022/01/Ventured-Podcast-1.png 160w, https://www.htgc.com/wp-content/uploads/2022/01/Ventured-Podcast-1-150x150.png 150w" sizes="(max-width: 160px) 100vw, 160px" class="et-waypoint et_pb_animation_top et_pb_animation_top_tablet et_pb_animation_top_phone wp-image-5370" /></span></div>
+					<div class="et_pb_blurb_container">
+						<h4 class="et_pb_module_header"><span>Ventured Growth Podcast</span></h4>
+						<div class="et_pb_blurb_description"><p>Listen to conversations with today&#8217;s top innovators.</p></div>
+					</div>
+				</div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div id="financial-highlights-section" class="et_pb_section et_pb_section_3 financial-highlights-section et_pb_with_background et_pb_section_parallax et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_5 graphics-holder-row">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_3  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_0 big-heading  et_pb_text_align_center et_pb_bg_layout_dark">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2>Hercules Capital is the largest business development company focused on venture lending, and the lender of choice for innovative entrepreneurs and their venture capital partners.</h2></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_6 money-figures-row">
+				<div class="et_pb_column et_pb_column_1_3 et_pb_column_4  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_number_counter et_pb_number_counter_0 append-sup-a append-B  et_pb_text_align_center et_pb_bg_layout_dark et_pb_with_title" data-number-value="29.0" data-number-separator="">
+				
+				
+				
+				
+				<div class="percent" ><p><span class="percent-value"></span><span class="percent-sign"></span></p></div>
+				<h3 class="title">in commitments</h3>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_3 et_pb_column_5  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_number_counter et_pb_number_counter_1 append-plus append-sup-a  et_pb_text_align_center et_pb_bg_layout_dark et_pb_with_title" data-number-value="290" data-number-separator="">
+				
+				
+				
+				
+				<div class="percent" ><p><span class="percent-value"></span><span class="percent-sign"></span></p></div>
+				<h3 class="title">IPO and M&amp;A exits</h3>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_3 et_pb_column_6  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_number_counter et_pb_number_counter_2 append-plus append-sup-a  et_pb_text_align_center et_pb_bg_layout_dark et_pb_with_title" data-number-value="700" data-number-separator="">
+				
+				
+				
+				
+				<div class="percent" ><p><span class="percent-value"></span><span class="percent-sign"></span></p></div>
+				<h3 class="title">companies funded</h3>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_7 money-figures-row">
+				<div class="et_pb_column et_pb_column_1_3 et_pb_column_7  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_number_counter et_pb_number_counter_3 append-sup-b append-sup-c append-B  et_pb_text_align_center et_pb_bg_layout_dark et_pb_with_title" data-number-value="6.5" data-number-separator="">
+				
+				
+				
+				
+				<div class="percent" ><p><span class="percent-value"></span><span class="percent-sign"></span></p></div>
+				<h3 class="title">assets under management</h3>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_3 et_pb_column_8  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_number_counter et_pb_number_counter_4 append-plus append-sup-a  et_pb_text_align_center et_pb_bg_layout_dark et_pb_with_title" data-number-value="1000" data-number-separator="">
+				
+				
+				
+				
+				<div class="percent"  style="color:#ffffff"><p><span class="percent-value"></span><span class="percent-sign"></span></p></div>
+				<h3 class="title">co-investments with VC &amp; PE firms</h3>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_3 et_pb_column_9  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_number_counter et_pb_number_counter_5 append-M append-sup-b  et_pb_text_align_center et_pb_bg_layout_dark et_pb_with_title" data-number-value="701.0" data-number-separator="">
+				
+				
+				
+				
+				<div class="percent" ><p><span class="percent-value"></span><span class="percent-sign"></span></p></div>
+				<h3 class="title">new debt &amp; equity commitments</h3>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_8 money-figures-row">
+				<div class="et_pb_column et_pb_column_1_3 et_pb_column_10  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_number_counter et_pb_number_counter_6 append-B append-sup-a   et_pb_text_align_center et_pb_bg_layout_dark et_pb_with_title" data-number-value="29.0B" data-number-separator="">
+				
+				
+				
+				
+				<div class="percent" ><p><span class="percent-value"></span><span class="percent-sign"></span></p></div>
+				<h3 class="title">in commitments</h3>
+			</div><div class="et_pb_module et_pb_number_counter et_pb_number_counter_7 append-plus append-sup-a  et_pb_text_align_center et_pb_bg_layout_dark et_pb_with_title" data-number-value="290" data-number-separator="">
+				
+				
+				
+				
+				<div class="percent" ><p><span class="percent-value"></span><span class="percent-sign"></span></p></div>
+				<h3 class="title">IPO and M&amp;A exits</h3>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_3 et_pb_column_11  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_number_counter et_pb_number_counter_8  et_pb_text_align_center et_pb_bg_layout_dark et_pb_with_title" data-number-value="700+" data-number-separator="">
+				
+				
+				
+				
+				<div class="percent" ><p><span class="percent-value"></span><span class="percent-sign"></span></p></div>
+				<h3 class="title">companies funded</h3>
+			</div><div class="et_pb_module et_pb_number_counter et_pb_number_counter_9 append-sup-b append-sup-c append-B append-plus  et_pb_text_align_center et_pb_bg_layout_dark et_pb_with_title" data-number-value="6.5B" data-number-separator="">
+				
+				
+				
+				
+				<div class="percent" ><p><span class="percent-value"></span><span class="percent-sign"></span></p></div>
+				<h3 class="title">assets under management</h3>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_3 et_pb_column_12  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_number_counter et_pb_number_counter_10 append-plus append-sup-a  et_pb_text_align_center et_pb_bg_layout_dark et_pb_with_title" data-number-value="1000" data-number-separator="">
+				
+				
+				
+				
+				<div class="percent"  style="color:#ffffff"><p><span class="percent-value"></span><span class="percent-sign"></span></p></div>
+				<h3 class="title">co-investments with VC &amp; PE firms</h3>
+			</div><div class="et_pb_module et_pb_number_counter et_pb_number_counter_11 append-M append-sup-b  et_pb_text_align_center et_pb_bg_layout_dark et_pb_with_title" data-number-value="701.0" data-number-separator="">
+				
+				
+				
+				
+				<div class="percent" ><p><span class="percent-value"></span><span class="percent-sign"></span></p></div>
+				<h3 class="title">new debt &amp; equity commitments</h3>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_9 stat-footnote">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_13  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_1 stats-footnote  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><p><sup>(a)</sup>Since inception through September 30, 2026 <sup>(b)</sup>Q3 2026  <sup>(c)</sup>Assets under management includes assets managed by Hercules Capital and its Adviser Subsidiary</p></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_10 fullwidth-row graphics-bottom-row et_pb_row_fullwidth">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_14 graphics-bottom-column-fullwidth  et_pb_css_mix_blend_mode_passthrough et-last-child et_pb_column_empty">
+				
+				
+				
+				
+				
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_4 industries-section et_pb_with_background et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_13 padding-0">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_15  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_3  et_pb_text_align_center et_pb_bg_layout_dark">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2>FOCUS ON THE INNOVATION ECONOMY</h2></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_14">
+				<div class="et_pb_column et_pb_column_1_4 et_pb_column_16  et_pb_css_mix_blend_mode_passthrough et_pb_column_empty">
+				
+				
+				
+				
+				
+			</div><div class="et_pb_column et_pb_column_1_4 et_pb_column_17  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_blurb et_pb_blurb_3  et_pb_text_align_center  et_pb_blurb_position_top et_pb_bg_layout_dark">
+				
+				
+				
+				
+				<div class="et_pb_blurb_content">
+					<div class="et_pb_main_blurb_image"><a href="https://www.htgc.com/life-sciences/"><span class="et_pb_image_wrap et_pb_only_image_mode_wrap"><img loading="lazy" decoding="async" width="108" height="170" src="https://www.htgc.com/wp-content/uploads/2022/01/Life-Sciences.png" alt="Microscope icon." class="et-waypoint et_pb_animation_top et_pb_animation_top_tablet et_pb_animation_top_phone wp-image-5407" /></span></a></div>
+					<div class="et_pb_blurb_container">
+						<h4 class="et_pb_module_header"><a href="https://www.htgc.com/life-sciences/">Life Sciences</a></h4>
+						
+					</div>
+				</div>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_4 et_pb_column_18  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_blurb et_pb_blurb_4 technology  et_pb_text_align_center  et_pb_blurb_position_top et_pb_bg_layout_dark">
+				
+				
+				
+				
+				<div class="et_pb_blurb_content">
+					<div class="et_pb_main_blurb_image"><a href="https://www.htgc.com/technology/"><span class="et_pb_image_wrap et_pb_only_image_mode_wrap"><img loading="lazy" decoding="async" width="159" height="156" src="https://www.htgc.com/wp-content/uploads/2022/01/Technology-2.png" alt="Computer chip icon." class="et-waypoint et_pb_animation_top et_pb_animation_top_tablet et_pb_animation_top_phone wp-image-5417" /></span></a></div>
+					<div class="et_pb_blurb_container">
+						<h4 class="et_pb_module_header"><a href="https://www.htgc.com/technology/">Technology</a></h4>
+						
+					</div>
+				</div>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_4 et_pb_column_19  et_pb_css_mix_blend_mode_passthrough et-last-child et_pb_column_empty">
+				
+				
+				
+				
+				
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_15">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_20  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_4  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h3 style="text-align: center;"><span class="a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none" style="color: #ffffff;">With our expertise of over 21 years of partnering with companies in the life sciences and technology sectors, Hercules Capital delivers the flexible capital that venture-backed innovators need to navigate risk, accelerate growth, and reach critical milestones.</span></h3></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_5 industries-section et_pb_with_background et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_16 padding-0">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_21  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_5  et_pb_text_align_center et_pb_bg_layout_dark">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2>FOCUS ON THE INNOVATION ECONOMY</h2></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_17">
+				<div class="et_pb_column et_pb_column_1_4 et_pb_column_22  et_pb_css_mix_blend_mode_passthrough et_pb_column_empty">
+				
+				
+				
+				
+				
+			</div><div class="et_pb_column et_pb_column_1_4 et_pb_column_23  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_blurb et_pb_blurb_5  et_pb_text_align_center  et_pb_blurb_position_top et_pb_bg_layout_dark">
+				
+				
+				
+				
+				<div class="et_pb_blurb_content">
+					<div class="et_pb_main_blurb_image"><a href="https://www.htgc.com/life-sciences/"><span class="et_pb_image_wrap et_pb_only_image_mode_wrap"><img loading="lazy" decoding="async" width="108" height="170" src="https://www.htgc.com/wp-content/uploads/2022/01/Life-Sciences.png" alt="Microscope icon." class="et-waypoint et_pb_animation_top et_pb_animation_top_tablet et_pb_animation_top_phone wp-image-5407" /></span></a></div>
+					<div class="et_pb_blurb_container">
+						<h4 class="et_pb_module_header"><a href="https://www.htgc.com/life-sciences/">Life Sciences</a></h4>
+						
+					</div>
+				</div>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_4 et_pb_column_24  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_blurb et_pb_blurb_6 technology  et_pb_text_align_center  et_pb_blurb_position_top et_pb_bg_layout_dark">
+				
+				
+				
+				
+				<div class="et_pb_blurb_content">
+					<div class="et_pb_main_blurb_image"><a href="https://www.htgc.com/technology/"><span class="et_pb_image_wrap et_pb_only_image_mode_wrap"><img loading="lazy" decoding="async" width="159" height="156" src="https://www.htgc.com/wp-content/uploads/2022/01/Technology-2.png" alt="Computer chip icon." class="et-waypoint et_pb_animation_top et_pb_animation_top_tablet et_pb_animation_top_phone wp-image-5417" /></span></a></div>
+					<div class="et_pb_blurb_container">
+						<h4 class="et_pb_module_header"><a href="https://www.htgc.com/technology/">Technology</a></h4>
+						
+					</div>
+				</div>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_4 et_pb_column_25  et_pb_css_mix_blend_mode_passthrough et-last-child et_pb_column_empty">
+				
+				
+				
+				
+				
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_18">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_26  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_6  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h3 style="text-align: center;"><span class="a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none" style="color: #ffffff;">With our expertise of over 20 years of partnering with companies in the life sciences and technology sectors, Hercules Capital delivers the flexible capital that venture-backed innovators need to navigate risk, accelerate growth, and reach critical milestones.</span></h3></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_6 team-slider-section et_pb_section_parallax et_pb_with_background et_section_regular" >
+				
+				<span class="et_parallax_bg_wrap"><span
+						class="et_parallax_bg et_pb_parallax_css"
+						style="background-image: url(./wp-content/uploads/2017/01/featured-portfolio-bg-1.jpg);"
+					></span></span>
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_19 force-full-width et_pb_row_fullwidth">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_27  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_7 team-slider-container  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner">
+
+        <div class="team-slider-wrap">
+            <div class="team-slider">
+                
+                    <div class="team-slider-item">
+
+                        <div
+                            class="masonry-item masonry-heading mobile-enabled the-hercules-team-24 team-thumb-medium">
+                            <h3>
+                                The Hercules Team                            </h3>
+
+                                                            <a href="https://www.htgc.com/meet-the-team/" class="et_pb_button">View All</a>
+                                                    </div>
+                        <div class="masonry-item team-thumb-thumbnail"><img fetchpriority="high" decoding="async" width="350" height="350" src="./wp-content/uploads/2026/08/Scott-Bluestein-1-350x350.png" class="attachment-team-thumb-thumbnail size-team-thumb-thumbnail wp-post-image" alt="Scott Bluestein" /></div><div class="masonry-item team-thumb-thumbnail"><img loading="lazy" decoding="async" width="350" height="350" src="./wp-content/uploads/2026/08/Kiersten-Zaza-Botelho-1-350x350.png" class="attachment-team-thumb-thumbnail size-team-thumb-thumbnail wp-post-image" alt="Kiersten Zaza Botelho" /></div><div class="masonry-item team-thumb-thumbnail"><img loading="lazy" decoding="async" width="350" height="350" src="./wp-content/uploads/2025/02/Kate-Kinlin-1-350x350.png" class="attachment-team-thumb-thumbnail size-team-thumb-thumbnail wp-post-image" alt="Kate Kinlin" /></div><div class="masonry-item team-thumb-tall"><img loading="lazy" decoding="async" width="350" height="700" src="./wp-content/uploads/2025/02/Catherine-Jhung-1-350x700.png" class="attachment-team-thumb-tall size-team-thumb-tall wp-post-image" alt="" /></div><div class="masonry-item team-thumb-medium"><img loading="lazy" decoding="async" width="700" height="350" src="./wp-content/uploads/2025/02/Mike-Hara-3-700x350.png" class="attachment-team-thumb-medium size-team-thumb-medium wp-post-image" alt="" /></div><div class="masonry-item team-thumb-tall"><img loading="lazy" decoding="async" width="350" height="700" src="./wp-content/uploads/2025/02/Bryan-Jadot-2-350x700.png" class="attachment-team-thumb-tall size-team-thumb-tall wp-post-image" alt="" /></div><div class="masonry-item team-thumb-large"><img loading="lazy" decoding="async" width="700" height="700" src="./wp-content/uploads/2025/02/Steve-Kuo-1-700x700.png" class="attachment-team-thumb-large size-team-thumb-large wp-post-image" alt="" /></div>                    </div>
+                                </div>
+            <style>.masonry-item.the-hercules-team-24{ background:#f33139}</style>        </div>
+
+        </div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_7 testimonial-section et_pb_with_background et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_22 big-testimonial-row et_pb_equal_columns et_pb_gutters1">
+				<div class="et_pb_column et_pb_column_1_2 et_pb_column_28  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_8 big-testimonial  et_pb_text_align_left et_pb_bg_layout_dark">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><blockquote><p>Hercules has been a great partner for Box since 2008. They were very supportive during the financial crisis and grew through multiple transactions as our business started to scale. The Hercules team is flexible, creative and easy to work with. I would highly recommend them for any growth company looking for capital.</p></blockquote>
+<p><strong>Dylan Smith</strong><br />
+CFO, Box<br />
+<br />
+<img loading="lazy" decoding="async" class="alignnone  wp-image-56 testimonial-image" src="https://www.htgc.com/wp-content/uploads/2017/07/box_white.png" alt="box." width="181" height="100" /></div>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_2 et_pb_column_29  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_image et_pb_image_0">
+				
+				
+				
+				
+				<span class="et_pb_image_wrap "><img loading="lazy" decoding="async" width="284" height="386" src="https://www.htgc.com/wp-content/uploads/2017/07/smith-look-left.png" alt="Dylan C. Smith Co-Founder and Chief Financial Officer of Box." title="" srcset="https://www.htgc.com/wp-content/uploads/2017/07/smith-look-left.png 284w, https://www.htgc.com/wp-content/uploads/2017/07/smith-look-left-221x300.png 221w" sizes="(max-width: 284px) 100vw, 284px" class="wp-image-1820" /></span>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_9 inner-page-featured-portfolio et_pb_section_parallax et_pb_with_background et_section_regular" >
+				
+				<span class="et_parallax_bg_wrap"><span
+						class="et_parallax_bg et_pb_parallax_css"
+						style="background-image: url(./wp-content/uploads/2017/01/featured-portfolio-bg.jpg);"
+					></span></span>
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_25 featured-portfolio-wrap">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_30  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_9 home-filterable-portfolio-wrapper  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2>Featured Portfolio Companies</h2>
+<p>
+        <div class="et_pb_filterable_portfolio_custom et_pb_portfolio_custom et_pb_filterable_portfolio_grid_custom clearfix et_pb_module et_pb_bg_layout_light">
+            <div class="et_pb_portfolio_items_wrapper_custom no_pagination">
+                <div class="et_pb_portfolio_filters_custom filterable-portfolio-menu clearfix">
+                    <ul class="filterable-portfolio-menu_custom clearfix">
+                    
+                        <li class="et_pb_portfolio_filter">
+                            <a data-slider="0" href="#" class="active" data-category-slug="life-sciences">Life Sciences</a>
+                        </li>
+
+                        
+                        <li class="et_pb_portfolio_filter">
+                            <a data-slider="1" href="#" class="" data-category-slug="technology">Technology</a>
+                        </li>
+
+                                            </ul>
+                    <div class="arrow-slick-fake">
+                        <a href="#" class="arrow-prev-fake"></a>
+                        <a href="#" class="arrow-next-fake"></a>
+                    </div>
+                </div>
+
+                <div class="et_pb_portfolio_items_custom filterable-portfolio-slider">
+                    
+                            <div class="industry-portfolio clearfix">
+
+                                                                <div id="post-9591" class="et_smooth_scroll_disabled et_pb_portfolio_item et_pb_grid_item first_in_row Marathon_Health" style="display: block">
+                                        <a href="#project-member9591" class="project-popup-trigger">
+                                            <span class="et_portfolio_image">
+                                                <span class="et_pb_portfolio_image-cell">
+                                                    <img decoding="async" src="./wp-content/uploads/2025/01/Marathon-Health-logo-1.png" alt="Marathon Health" class="">
+                                                    <span class="et_overlay"></span>       
+                                                </span>
+                                            </span>
+                                        </a>
+                                        <div class="popup-holder">
+                                            <div id="project-member9591" class="project-popup-content">
+                                                <div class="project-popup-content-wrap clearfix">
+                                                    <div class="project-popup-content-row">
+                                                        <div class="project-popup-content-tbl">
+                                                            <div class="project-popup-content-tbl-cell project-image-cell">
+                                                                <div class="thumbnail-content">
+                                                                    <img decoding="async" src="./wp-content/uploads/2025/01/Marathon-Health-logo-1.png" alt="Marathon Health" />
+                                                                </div>
+                                                            </div>
+                                                            <div class="project-popup-content-tbl-cell">
+                                                                <h4>Marathon Health</h4>
+                                                                <div class="project-popup-desc">
+                                                                    Marathon Health, a leading provider of direct primary care for employers and unions in the U.S., is transforming healthcare delivery through a patient-first approach, providing more convenient access to in-person and virtual care, leading to better health outcomes for patients and meaningful cost-of-care savings.                                                                </div>
+                                                                                                                                    <address>
+                                                                        <p></p>                                                                        <a href="https://marathon.health/" target="_blank">marathon.health</a>                                                                    </address>
+                                                                                                                            </div>
+                                                        </div>
+
+                                                    </div>
+                                                    <a href="#" class="project-fake-close-btn"><span class="span-close-icn"></span></a>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div id="post-10782" class="et_smooth_scroll_disabled et_pb_portfolio_item et_pb_grid_item  Maze_Therapeutics" style="display: block">
+                                        <a href="#project-member10782" class="project-popup-trigger">
+                                            <span class="et_portfolio_image">
+                                                <span class="et_pb_portfolio_image-cell">
+                                                    <img decoding="async" src="./wp-content/uploads/2026/06/maze-therapeutics-logo.png" alt="Maze Therapeutics" class="">
+                                                    <span class="et_overlay"></span>       
+                                                </span>
+                                            </span>
+                                        </a>
+                                        <div class="popup-holder">
+                                            <div id="project-member10782" class="project-popup-content">
+                                                <div class="project-popup-content-wrap clearfix">
+                                                    <div class="project-popup-content-row">
+                                                        <div class="project-popup-content-tbl">
+                                                            <div class="project-popup-content-tbl-cell project-image-cell">
+                                                                <div class="thumbnail-content">
+                                                                    <img decoding="async" src="./wp-content/uploads/2026/06/maze-therapeutics-logo.png" alt="Maze Therapeutics" />
+                                                                </div>
+                                                            </div>
+                                                            <div class="project-popup-content-tbl-cell">
+                                                                <h4>Maze Therapeutics</h4>
+                                                                <div class="project-popup-desc">
+                                                                    Maze Therapeutics is a clinical-stage biopharmaceutical company harnessing the power of human genetics to develop novel small molecule precision medicines for patients with kidney and metabolic diseases. Guided by its Compass™ platform, Maze pursues genetically validated targets by integrating variant discovery and functionalization to discover and advance small molecule programs with first- or best-in-class potential.                                                                </div>
+                                                                                                                                    <address>
+                                                                        <p></p>                                                                        <a href="https://mazetx.com/" target="_blank">mazetx.com</a>                                                                    </address>
+                                                                                                                            </div>
+                                                        </div>
+
+                                                    </div>
+                                                    <a href="#" class="project-fake-close-btn"><span class="span-close-icn"></span></a>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div id="post-9890" class="et_smooth_scroll_disabled et_pb_portfolio_item et_pb_grid_item  MoonLake" style="display: block">
+                                        <a href="#project-member9890" class="project-popup-trigger">
+                                            <span class="et_portfolio_image">
+                                                <span class="et_pb_portfolio_image-cell">
+                                                    <img decoding="async" src="./wp-content/uploads/2025/05/Moonlake.png" alt="MoonLake" class="">
+                                                    <span class="et_overlay"></span>       
+                                                </span>
+                                            </span>
+                                        </a>
+                                        <div class="popup-holder">
+                                            <div id="project-member9890" class="project-popup-content">
+                                                <div class="project-popup-content-wrap clearfix">
+                                                    <div class="project-popup-content-row">
+                                                        <div class="project-popup-content-tbl">
+                                                            <div class="project-popup-content-tbl-cell project-image-cell">
+                                                                <div class="thumbnail-content">
+                                                                    <img decoding="async" src="./wp-content/uploads/2025/05/Moonlake.png" alt="MoonLake" />
+                                                                </div>
+                                                            </div>
+                                                            <div class="project-popup-content-tbl-cell">
+                                                                <h4>MoonLake</h4>
+                                                                <div class="project-popup-desc">
+                                                                    MoonLake Immunotherapeutics is a clinical-stage biopharmaceutical company unlocking the potential of sonelokimab, a novel investigational Nanobody® for the treatment of inflammatory disease, to revolutionize outcomes for patients. Sonelokimab inhibits IL-17A and IL-17F by inhibiting the IL-17A/A, IL-17A/F, and IL-17F/F dimers that drive inflammation.                                                                </div>
+                                                                                                                                    <address>
+                                                                        <p></p>                                                                        <a href="https://moonlaketx.com/" target="_blank">moonlaketx.com</a>                                                                    </address>
+                                                                                                                            </div>
+                                                        </div>
+
+                                                    </div>
+                                                    <a href="#" class="project-fake-close-btn"><span class="span-close-icn"></span></a>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                
+                            </div>
+
+                        
+                            <div class="industry-portfolio clearfix">
+
+                                                                <div id="post-9598" class="et_smooth_scroll_disabled et_pb_portfolio_item et_pb_grid_item first_in_row Armis" style="display: block">
+                                        <a href="#project-member9598" class="project-popup-trigger">
+                                            <span class="et_portfolio_image">
+                                                <span class="et_pb_portfolio_image-cell">
+                                                    <img decoding="async" src="./wp-content/uploads/2025/01/Armis-logo-1.png" alt="Armis" class="">
+                                                    <span class="et_overlay"></span>       
+                                                </span>
+                                            </span>
+                                        </a>
+                                        <div class="popup-holder">
+                                            <div id="project-member9598" class="project-popup-content">
+                                                <div class="project-popup-content-wrap clearfix">
+                                                    <div class="project-popup-content-row">
+                                                        <div class="project-popup-content-tbl">
+                                                            <div class="project-popup-content-tbl-cell project-image-cell">
+                                                                <div class="thumbnail-content">
+                                                                    <img decoding="async" src="./wp-content/uploads/2025/01/Armis-logo-1.png" alt="Armis" />
+                                                                </div>
+                                                            </div>
+                                                            <div class="project-popup-content-tbl-cell">
+                                                                <h4>Armis</h4>
+                                                                <div class="project-popup-desc">
+                                                                    Armis, the cyber exposure management & security company, protects the entire attack surface and manages the organization’s cyber risk exposure in real time.                                                                </div>
+                                                                                                                                    <address>
+                                                                        <p></p>                                                                        <a href="https://www.armis.com/" target="_blank">armis.com</a>                                                                    </address>
+                                                                                                                            </div>
+                                                        </div>
+
+                                                    </div>
+                                                    <a href="#" class="project-fake-close-btn"><span class="span-close-icn"></span></a>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div id="post-10650" class="et_smooth_scroll_disabled et_pb_portfolio_item et_pb_grid_item  Fin" style="display: block">
+                                        <a href="#project-member10650" class="project-popup-trigger">
+                                            <span class="et_portfolio_image">
+                                                <span class="et_pb_portfolio_image-cell">
+                                                    <img decoding="async" src="./wp-content/uploads/2026/04/Fin-logo.png" alt="Fin" class="">
+                                                    <span class="et_overlay"></span>       
+                                                </span>
+                                            </span>
+                                        </a>
+                                        <div class="popup-holder">
+                                            <div id="project-member10650" class="project-popup-content">
+                                                <div class="project-popup-content-wrap clearfix">
+                                                    <div class="project-popup-content-row">
+                                                        <div class="project-popup-content-tbl">
+                                                            <div class="project-popup-content-tbl-cell project-image-cell">
+                                                                <div class="thumbnail-content">
+                                                                    <img decoding="async" src="./wp-content/uploads/2026/04/Fin-logo.png" alt="Fin" />
+                                                                </div>
+                                                            </div>
+                                                            <div class="project-popup-content-tbl-cell">
+                                                                <h4>Fin</h4>
+                                                                <div class="project-popup-desc">
+                                                                    Fin is the AI customer service company helping businesses deliver incredible customer experiences at scale. The platform combines Fin, the #1 AI Agent for customer service, with its next-generation Helpdesk, a modern workspace that gives support teams the power, speed and intelligence they need.                                                                </div>
+                                                                                                                                    <address>
+                                                                        <p></p>                                                                        <a href="https://fin.ai/" target="_blank">fin.ai</a>                                                                    </address>
+                                                                                                                            </div>
+                                                        </div>
+
+                                                    </div>
+                                                    <a href="#" class="project-fake-close-btn"><span class="span-close-icn"></span></a>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div id="post-9153" class="et_smooth_scroll_disabled et_pb_portfolio_item et_pb_grid_item  Shield_AI" style="display: block">
+                                        <a href="#project-member9153" class="project-popup-trigger">
+                                            <span class="et_portfolio_image">
+                                                <span class="et_pb_portfolio_image-cell">
+                                                    <img decoding="async" src="./wp-content/uploads/2024/06/Shield-AI-logo-2026.png" alt="Shield AI" class="">
+                                                    <span class="et_overlay"></span>       
+                                                </span>
+                                            </span>
+                                        </a>
+                                        <div class="popup-holder">
+                                            <div id="project-member9153" class="project-popup-content">
+                                                <div class="project-popup-content-wrap clearfix">
+                                                    <div class="project-popup-content-row">
+                                                        <div class="project-popup-content-tbl">
+                                                            <div class="project-popup-content-tbl-cell project-image-cell">
+                                                                <div class="thumbnail-content">
+                                                                    <img decoding="async" src="./wp-content/uploads/2024/06/Shield-AI-logo-2026.png" alt="Shield AI" />
+                                                                </div>
+                                                            </div>
+                                                            <div class="project-popup-content-tbl-cell">
+                                                                <h4>Shield AI</h4>
+                                                                <div class="project-popup-desc">
+                                                                    Shield AI is a defense technology company whose mission is to protect service members and civilians with intelligent systems. In pursuit of this mission, Shield AI is building the world’s best AI pilot.                                                                </div>
+                                                                                                                                    <address>
+                                                                        <p></p>                                                                        <a href="https://shield.ai/" target="_blank">www.shield.ai</a>                                                                    </address>
+                                                                                                                            </div>
+                                                        </div>
+
+                                                    </div>
+                                                    <a href="#" class="project-fake-close-btn"><span class="span-close-icn"></span></a>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                
+                            </div>
+
+                                        </div>
+            </div>
+        </div>
+
+    </div>
+			</div><div class="et_pb_button_module_wrapper et_pb_button_0_wrapper et_pb_button_alignment_center et_pb_module ">
+				<a class="et_pb_button et_pb_button_0 et_hover_enabled et_pb_bg_layout_dark" href="https://www.htgc.com/portfolio/">View All</a>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_10 case-study-section et_pb_with_background et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_30 graphics-case-study-row">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_31  et_pb_css_mix_blend_mode_passthrough et-last-child et_pb_column_empty">
+				
+				
+				
+				
+				
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_31 case-study-row">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_32 case-study-fullwidth-column  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_tabs et_pb_tabs_0 vertical-nav-tab case-study-tab " >
+				
+				
+				
+				
+				<ul class="et_pb_tabs_controls clearfix">
+					<li class="et_pb_tab_0 et_pb_tab_active"><a href="#">Life Sciences</a></li><li class="et_pb_tab_1"><a href="#">Technology</a></li>
+				</ul>
+				<div class="et_pb_all_tabs">
+					<div class="et_pb_tab et_pb_tab_0 clearfix et_pb_active_content">
+				
+				
+				
+				
+				<div class="et_pb_tab_content"><p><img loading="lazy" decoding="async" class="alignnone size-full wp-image-91" src="https://www.htgc.com/wp-content/uploads/2017/01/insmed-logo-@2x.png" alt="Insmed." width="243" height="84" srcset="https://www.htgc.com/wp-content/uploads/2017/01/insmed-logo-@2x.png 504w, https://www.htgc.com/wp-content/uploads/2017/01/insmed-logo-@2x-300x104.png 300w" sizes="(max-width: 243px) 100vw, 243px" /></p>
+<p>Hercules’ understanding and decades of experience working with companies in the life sciences sector meant they were able to recognize the elements – an experienced management team, a solid product and a well-managed balance sheet – that make up a company positioned to realize its full potential.</p>
+<p>&nbsp;</p>
+<p><a class="big-button bigtransparent" href="https://www.htgc.com/wp-content/uploads/2017/07/Hercules_CaseStudy_Insmed_R1.pdf" target="_blank" rel="noopener noreferrer">Read more</a></p></div>
+			</div><div class="et_pb_tab et_pb_tab_1 clearfix">
+				
+				
+				
+				
+				<div class="et_pb_tab_content"><p><img loading="lazy" decoding="async" class="alignnone size-full wp-image-2413" src="https://www.htgc.com/wp-content/uploads/2017/01/druva_white.png" alt="Druva." width="275" height="120" /></p>
+<p>By turning to Hercules, a specialty finance company that focused on venture debt in the technology space, Druva was able to access more capital than a traditional bank could provide and avoid the dilution that would be caused by raising additional equity.</p>
+<p>&nbsp;</p>
+<p><a class="big-button bigtransparent" href="https://www.htgc.com/wp-content/uploads/2017/07/Hercules_CaseStudy_Druva_R1.pdf" target="_blank" rel="noopener noreferrer">Read more</a></p></div>
+			</div>
+				</div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_32 graphics-bottom-case-study-row">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_33  et_pb_css_mix_blend_mode_passthrough et-last-child et_pb_column_empty">
+				
+				
+				
+				
+				
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div>		</div>
+	</div>
+						</div>
+
+				
+				</article>
+
+			
+
+</div>
+
+
+	<span class="et_pb_scroll_top et-pb-icon"></span>
+
+
+			<footer id="main-footer">
+				<div class="et_parallax_bg et_pb_parallax_css"></div>
+				
+<div class="container">
+	<div id="footer-widgets" class="clearfix">
+	<div class="footer-widget sidebar-2 "><div id="nav_menu-6" class="widget-odd widget-first widget-1 fwidget et_pb_widget widget_nav_menu"><div class="menu-footer-menu-contact-with-us-container"><ul id="menu-footer-menu-contact-with-us" class="menu"><li id="menu-item-2473" class="black-border-btn menu-item menu-item-type-post_type menu-item-object-page menu-item-2473"><a href="https://www.htgc.com/contact-us/">Work with us</a></li>
+</ul></div></div><div id="text-2" class="widget-even widget-2 contact-us-text fwidget et_pb_widget widget_text">			<div class="textwidget"><a href="https://www.google.com/maps?hl=en&q=1+N+B+Street,+Suite+2000+San+Mateo,+CA+94401" target="_blank"><i class="fas fa-map-marker" aria-hidden="true"></i>1 N B Street. Suite 2000, San Mateo, CA 94401</a>
+<p><i class="fa fa-phone" aria-hidden="true"></i>650.289.3060</p>
+<p><i class="fa fa-envelope" aria-hidden="true"></i><a href="mailto:Info@htgc.com">Info@htgc.com</a></p></div>
+		</div><div id="text-4" class="widget-odd widget-last widget-3 linkedin-pic fwidget et_pb_widget widget_text"><h4 class="title">Follow us on</h4>			<div class="textwidget"><p><a href="https://www.linkedin.com/company/hercules-capital/" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="image attachment-full alignnone wp-image-2566 size-full" style="max-width: 100%; height: auto;" src="https://www.htgc.com/wp-content/uploads/2017/10/linkedinlong.png" alt="LinkedIn." width="118" height="30" /></a></p>
+</div>
+		</div></div> <!-- end .footer-widget --><div class="footer-widget sidebar-3 "><div id="nav_menu-2" class="widget-odd widget-first widget-1 et_pb_text_align_right inline-menu thin-menu-item fwidget et_pb_widget widget_nav_menu"><div class="menu-footer-menu-1-container"><ul id="menu-footer-menu-1" class="menu"><li id="menu-item-2470" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2470"><a href="https://www.htgc.com/life-sciences/">Life Sciences</a></li>
+<li id="menu-item-155" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-155"><a href="https://www.htgc.com/technology/">Technology</a></li>
+<li id="menu-item-10121" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10121"><a href="https://www.htgc.com/meet-the-team">Meet Our Team</a></li>
+<li id="menu-item-10122" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10122"><a href="https://investor.htgc.com/investor-relations/default.aspx">Investor Relations</a></li>
+</ul></div></div><div id="nav_menu-3" class="widget-even widget-last widget-2 et_pb_text_align_right pull-right margin-bottom-15 bold-menu-item fwidget et_pb_widget widget_nav_menu"><div class="menu-footer-menu-2-container"><ul id="menu-footer-menu-2" class="menu"><li id="menu-item-305" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-305"><a href="https://www.htgc.com/about/">About</a></li>
+<li id="menu-item-2475" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2475"><a href="https://www.htgc.com/portfolio">Portfolio</a></li>
+<li id="menu-item-2779" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2779"><a href="https://investor.htgc.com/news-events/press-releases/default.aspx">Press Releases</a></li>
+<li id="menu-item-10070" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10070"><a href="https://herculescapital.seiinvestorportal.com/coreauth/login">LP Portal</a></li>
+<li id="menu-item-10064" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-10064"><a href="https://www.htgc.com/category/podcast/">Podcast</a></li>
+<li id="menu-item-2476" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2476"><a href="https://www.htgc.com/careers/">Careers</a></li>
+<li id="menu-item-2477" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2477"><a href="https://www.htgc.com/giving-back/">Giving Back</a></li>
+<li id="menu-item-2778" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2778"><a href="https://www.htgc.com/contact-us/">Contact Us</a></li>
+</ul></div></div></div> <!-- end .footer-widget --><div class="footer-widget sidebar-4 "><div id="media_image-2" class="widget-odd widget-last widget-first widget-1 linkedin-pic fwidget et_pb_widget widget_media_image"><h4 class="title">Follow us on</h4><a href="https://www.linkedin.com/company/hercules-capital/"><img width="118" height="30" src="https://www.htgc.com/wp-content/uploads/2017/10/linkedinlong.png" class="image wp-image-2566  attachment-full size-full" alt="LinkedIn." style="max-width: 100%; height: auto;" decoding="async" loading="lazy" /></a></div></div> <!-- end .footer-widget --><div class="footer-widget sidebar-5  last"><div id="text-3" class="widget-odd widget-last widget-first widget-1 fwidget et_pb_widget widget_text">			<div class="textwidget"><p>© Copyright Hercules Capital, Inc. 2026. Loans are made or arranged pursuant to a California Finance Lenders Law license.</p>
+<p><a href="https://www.htgc.com/terms-and-conditions/">Terms and Conditions</a> | <a href="https://www.htgc.com/online-privacy-policy/">Privacy Policy</a> | <a href="https://www.htgc.com/california-notice-at-collection-and-privacy-policy/">California Notice at Collection and Privacy Policy</a></p>
+</div>
+		</div></div> <!-- end .footer-widget -->	</div> <!-- #footer-widgets -->
+</div>	<!-- .container -->
+
+                    <div id="footer-bottom">
+                        <div class="container clearfix">
+                            <ul class="et-social-icons">
+
+	<li class="et-social-icon et-social-facebook">
+		<a href="#" class="icon">
+			<span>Facebook</span>
+		</a>
+	</li>
+	<li class="et-social-icon et-social-twitter">
+		<a href="#" class="icon">
+			<span>X</span>
+		</a>
+	</li>
+	<li class="et-social-icon et-social-instagram">
+		<a href="#" class="icon">
+			<span>Instagram</span>
+		</a>
+	</li>
+	<li class="et-social-icon et-social-rss">
+		<a href="https://www.htgc.com/feed/" class="icon">
+			<span>RSS</span>
+		</a>
+	</li>
+
+</ul>
+                            <div id="footer-info">
+
+                                                                &copy; 2026 Hercules Capital                            </div>
+
+                        </div>	<!-- .container -->
+                    </div>
+
+			</footer> <!-- #main-footer -->
+		</div> <!-- #et-main-area -->
+
+
+	</div> <!-- #page-container -->
+
+	<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/hercules-capital/*","/wp-content/themes/Divi/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+
+<!-- Consent Management powered by Complianz | GDPR/CCPA Cookie Consent https://wordpress.org/plugins/complianz-gdpr -->
+<div id="cmplz-cookiebanner-container"><div id="cmplz-cookiebanner-1-optin" class="cmplz-cookiebanner cmplz-hidden banner-1 banner-a optin cmplz-bottom-right cmplz-categories-type-view-preferences" aria-modal="true" data-nosnippet="true" role="dialog" aria-live="polite" aria-labelledby="cmplz-header-1-optin" aria-describedby="cmplz-message-1-optin">
+	<div class="cmplz-header">
+		<div class="cmplz-logo"></div>
+		<div class="cmplz-title" id="cmplz-header-1-optin">Manage Consent</div>
+		<div class="cmplz-close" tabindex="0" role="button" aria-label="Close dialog">
+			<svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="times" class="svg-inline--fa fa-times fa-w-11" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 512" width="20" height="20"><path fill="currentColor" d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z"></path></svg>
+		</div>
+	</div>
+
+	<div class="cmplz-divider cmplz-divider-header"></div>
+	<div class="cmplz-body">
+		<div class="cmplz-message" id="cmplz-message-1-optin">To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions.</div>
+		<!-- categories start -->
+		<div class="cmplz-categories">
+			<div class="cmplz-category cmplz-functional">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-functional-1-optin">Functional</span>
+					<span class='cmplz-always-active'>
+						<span class="cmplz-banner-checkbox">
+							<input type="checkbox"
+									id="cmplz-functional-optin"
+									data-category="cmplz_functional"
+									class="cmplz-consent-checkbox cmplz-functional"
+									size="40"
+									value="1"/>
+							<label class="cmplz-label" for="cmplz-functional-optin"><span class="screen-reader-text">Functional</span></label>
+						</span>
+						Always active					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-functional-1-optin"
+							aria-labelledby="cmplz-title-functional-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-functional-1-optin" hidden>
+					<span class="cmplz-description-functional">The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-preferences">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-preferences-1-optin">Preferences</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-preferences-optin"
+								data-category="cmplz_preferences"
+								class="cmplz-consent-checkbox cmplz-preferences"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-preferences-optin"><span class="screen-reader-text">Preferences</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-preferences-1-optin"
+							aria-labelledby="cmplz-title-preferences-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-preferences-1-optin" hidden>
+					<span class="cmplz-description-preferences">The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-statistics">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-statistics-1-optin">Statistics</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-statistics-optin"
+								data-category="cmplz_statistics"
+								class="cmplz-consent-checkbox cmplz-statistics"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-statistics-optin"><span class="screen-reader-text">Statistics</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-statistics-1-optin"
+							aria-labelledby="cmplz-title-statistics-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-statistics-1-optin" hidden>
+					<span class="cmplz-description-statistics">The technical storage or access that is used exclusively for statistical purposes.</span>
+					<span class="cmplz-description-statistics-anonymous">The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-marketing">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-marketing-1-optin">Marketing</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-marketing-optin"
+								data-category="cmplz_marketing"
+								class="cmplz-consent-checkbox cmplz-marketing"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-marketing-optin"><span class="screen-reader-text">Marketing</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-marketing-1-optin"
+							aria-labelledby="cmplz-title-marketing-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-marketing-1-optin" hidden>
+					<span class="cmplz-description-marketing">The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.</span>
+				</div>
+			</div>
+		</div><!-- categories end -->
+			</div>
+
+	<div class="cmplz-links cmplz-information">
+		<ul>
+			<li><a class="cmplz-link cmplz-manage-options cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">Manage options</a></li>
+			<li><a class="cmplz-link cmplz-manage-third-parties cookie-statement" href="#" data-relative_url="#cmplz-cookies-overview">Manage services</a></li>
+			<li><a class="cmplz-link cmplz-manage-vendors tcf cookie-statement" href="#" data-relative_url="#cmplz-tcf-wrapper">Manage {vendor_count} vendors</a></li>
+			<li><a class="cmplz-link cmplz-external cmplz-read-more-purposes tcf" target="_blank" rel="noopener noreferrer nofollow" href="https://cookiedatabase.org/tcf/purposes/" aria-label="Read more about TCF purposes on Cookie Database">Read more about these purposes</a></li>
+		</ul>
+			</div>
+
+	<div class="cmplz-divider cmplz-footer"></div>
+
+	<div class="cmplz-buttons">
+		<button class="cmplz-btn cmplz-accept">Accept</button>
+		<button class="cmplz-btn cmplz-deny">Deny</button>
+		<button class="cmplz-btn cmplz-view-preferences">View preferences</button>
+		<button class="cmplz-btn cmplz-save-preferences">Save preferences</button>
+		<a class="cmplz-btn cmplz-manage-options tcf cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">View preferences</a>
+			</div>
+
+
+	<div class="cmplz-documents cmplz-links">
+		<ul>
+			<li><a class="cmplz-link cookie-statement" href="#" data-relative_url="">{title}</a></li>
+			<li><a class="cmplz-link privacy-statement" href="#" data-relative_url="">{title}</a></li>
+			<li><a class="cmplz-link impressum" href="#" data-relative_url="">{title}</a></li>
+		</ul>
+			</div>
+</div>
+<div id="cmplz-cookiebanner-1-optout" class="cmplz-cookiebanner cmplz-hidden banner-1 banner-a optout cmplz-bottom-right cmplz-categories-type-view-preferences" aria-modal="true" data-nosnippet="true" role="dialog" aria-live="polite" aria-labelledby="cmplz-header-1-optout" aria-describedby="cmplz-message-1-optout">
+	<div class="cmplz-header">
+		<div class="cmplz-logo"></div>
+		<div class="cmplz-title" id="cmplz-header-1-optout">Manage Consent</div>
+		<div class="cmplz-close" tabindex="0" role="button" aria-label="Close dialog">
+			<svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="times" class="svg-inline--fa fa-times fa-w-11" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 512" width="20" height="20"><path fill="currentColor" d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z"></path></svg>
+		</div>
+	</div>
+
+	<div class="cmplz-divider cmplz-divider-header"></div>
+	<div class="cmplz-body">
+		<div class="cmplz-message" id="cmplz-message-1-optout">To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions.</div>
+		<!-- categories start -->
+		<div class="cmplz-categories">
+			<div class="cmplz-category cmplz-functional">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-functional-1-optout">Functional</span>
+					<span class='cmplz-always-active'>
+						<span class="cmplz-banner-checkbox">
+							<input type="checkbox"
+									id="cmplz-functional-optout"
+									data-category="cmplz_functional"
+									class="cmplz-consent-checkbox cmplz-functional"
+									size="40"
+									value="1"/>
+							<label class="cmplz-label" for="cmplz-functional-optout"><span class="screen-reader-text">Functional</span></label>
+						</span>
+						Always active					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-functional-1-optout"
+							aria-labelledby="cmplz-title-functional-1-optout">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-functional-1-optout" hidden>
+					<span class="cmplz-description-functional">The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-preferences">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-preferences-1-optout">Preferences</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-preferences-optout"
+								data-category="cmplz_preferences"
+								class="cmplz-consent-checkbox cmplz-preferences"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-preferences-optout"><span class="screen-reader-text">Preferences</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-preferences-1-optout"
+							aria-labelledby="cmplz-title-preferences-1-optout">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-preferences-1-optout" hidden>
+					<span class="cmplz-description-preferences">The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-statistics">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-statistics-1-optout">Statistics</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-statistics-optout"
+								data-category="cmplz_statistics"
+								class="cmplz-consent-checkbox cmplz-statistics"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-statistics-optout"><span class="screen-reader-text">Statistics</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-statistics-1-optout"
+							aria-labelledby="cmplz-title-statistics-1-optout">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-statistics-1-optout" hidden>
+					<span class="cmplz-description-statistics">The technical storage or access that is used exclusively for statistical purposes.</span>
+					<span class="cmplz-description-statistics-anonymous">The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-marketing">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-marketing-1-optout">Marketing</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-marketing-optout"
+								data-category="cmplz_marketing"
+								class="cmplz-consent-checkbox cmplz-marketing"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-marketing-optout"><span class="screen-reader-text">Marketing</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-marketing-1-optout"
+							aria-labelledby="cmplz-title-marketing-1-optout">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-marketing-1-optout" hidden>
+					<span class="cmplz-description-marketing">The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.</span>
+				</div>
+			</div>
+		</div><!-- categories end -->
+			</div>
+
+	<div class="cmplz-links cmplz-information">
+		<ul>
+			<li><a class="cmplz-link cmplz-manage-options cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">Manage options</a></li>
+			<li><a class="cmplz-link cmplz-manage-third-parties cookie-statement" href="#" data-relative_url="#cmplz-cookies-overview">Manage services</a></li>
+			<li><a class="cmplz-link cmplz-manage-vendors tcf cookie-statement" href="#" data-relative_url="#cmplz-tcf-wrapper">Manage {vendor_count} vendors</a></li>
+			<li><a class="cmplz-link cmplz-external cmplz-read-more-purposes tcf" target="_blank" rel="noopener noreferrer nofollow" href="https://cookiedatabase.org/tcf/purposes/" aria-label="Read more about TCF purposes on Cookie Database">Read more about these purposes</a></li>
+		</ul>
+			</div>
+
+	<div class="cmplz-divider cmplz-footer"></div>
+
+	<div class="cmplz-buttons">
+		<button class="cmplz-btn cmplz-accept">Accept</button>
+		<button class="cmplz-btn cmplz-deny">Deny</button>
+		<button class="cmplz-btn cmplz-view-preferences">View preferences</button>
+		<button class="cmplz-btn cmplz-save-preferences">Save preferences</button>
+		<a class="cmplz-btn cmplz-manage-options tcf cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">View preferences</a>
+			</div>
+
+
+	<div class="cmplz-documents cmplz-links">
+		<ul>
+			<li><a class="cmplz-link cookie-statement" href="#" data-relative_url="">{title}</a></li>
+			<li><a class="cmplz-link privacy-statement" href="#" data-relative_url="">{title}</a></li>
+			<li><a class="cmplz-link impressum" href="#" data-relative_url="">{title}</a></li>
+		</ul>
+			</div>
+</div>
+</div>
+					<div id="cmplz-manage-consent" data-nosnippet="true"><button class="cmplz-btn cmplz-hidden cmplz-manage-consent manage-consent-1" aria-haspopup="dialog" aria-controls="cmplz-cookiebanner-1-optin">Manage consent</button>
+
+<button class="cmplz-btn cmplz-hidden cmplz-manage-consent manage-consent-1" aria-haspopup="dialog" aria-controls="cmplz-cookiebanner-1-optout">Manage consent</button>
+
+</div><!-- Google Tag Manager (noscript) -->
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MVDK7T9" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- End Google Tag Manager (noscript) --><script id="divi-custom-script-js-extra">
+var DIVI = {"item_count":"%d Item","items_count":"%d Items"};
+var et_builder_utils_params = {"condition":{"diviTheme":true,"extraTheme":false},"scrollLocations":["app","top"],"builderScrollLocations":{"desktop":"app","tablet":"app","phone":"app"},"onloadScrollLocation":"app","builderType":"fe"};
+var et_frontend_scripts = {"builderCssContainerPrefix":"#et-boc","builderCssLayoutPrefix":"#et-boc .et-l"};
+var et_pb_custom = {"ajaxurl":"./wp-admin/admin-ajax.php","images_uri":"./wp-content/themes/Divi/images","builder_images_uri":"./wp-content/themes/Divi/includes/builder/images","et_frontend_nonce":"228e3a71c7","subscription_failed":"Please, check the fields below to make sure you entered the correct information.","et_ab_log_nonce":"203838fc82","fill_message":"Please, fill in the following fields:","contact_error_message":"Please, fix the following errors:","invalid":"Invalid email","captcha":"Captcha","prev":"Prev","previous":"Previous","next":"Next","wrong_captcha":"You entered the wrong number in captcha.","wrong_checkbox":"Checkbox","ignore_waypoints":"no","is_divi_theme_used":"1","widget_search_selector":".widget_search","ab_tests":[],"is_ab_testing_active":"","page_id":"36","unique_test_id":"","ab_bounce_rate":"5","is_cache_plugin_active":"yes","is_shortcode_tracking":"","tinymce_uri":"./wp-content/themes/Divi/includes/builder/frontend-builder/assets/vendors","accent_color":"#7EBEC5","waypoints_options":[]};
+var et_pb_box_shadow_elements = [];
+//# sourceURL=divi-custom-script-js-extra
+</script>
+<script id="divi-custom-script-js" src="./wp-content/themes/Divi/js/scripts.min.js"></script>
+<script id="googlesitekit-consent-mode-js" src="./wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-consent-mode-5ef17bce870a966299fc.js"></script>
+<script id="fitvids-js" src="./wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/jquery.fitvids.js"></script>
+<script async data-wp-strategy="async" fetchpriority="low" id="comment-reply-js" src="./wp-includes/js/comment-reply.min.js"></script>
+<script id="jquery-mobile-js" src="./wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/jquery.mobile.js"></script>
+<script id="magnific-popup-js" src="./wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/magnific-popup.js"></script>
+<script id="easypiechart-js" src="./wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/easypiechart.js"></script>
+<script id="salvattore-js" src="./wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/salvattore.js"></script>
+<script id="et-core-common-js" src="./wp-content/themes/Divi/core/admin/js/common.js"></script>
+<script id="googlesitekit-events-provider-content-events-js-before">
+window._googlesitekit = window._googlesitekit || {};
+window._googlesitekit.contentEvents = {"postID":36,"isReadableSinglePost":false,"hasVimeoEmbed":false,"wordCount":0,"estimatedReadTimeSeconds":0,"isLastPageOfMultiPagePost":false,"readTimeThresholdPercent":85,"minimumReadTimeSeconds":5};
+//# sourceURL=googlesitekit-events-provider-content-events-js-before
+</script>
+<script id="googlesitekit-events-provider-content-events-js" src="./wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js" defer></script>
+<script id="custom-child-script-js-extra">
+var custom_localize_script = {"admin_ajax_url":"./wp-admin/admin-ajax.php"};
+//# sourceURL=custom-child-script-js-extra
+</script>
+<script id="js-cookie-js" src="./wp-includes/js/js.cookie.min.js"></script>
+<script id="custom-child-script-js" src="./wp-content/themes/hercules-capital/js/custom.js"></script>
+<script id="wp-consent-api-js-extra">
+var consent_api = {"consent_type":"optout","waitfor_consent_hook":"1","cookie_expiration":"30","cookie_prefix":"wp_consent","services":[]};
+//# sourceURL=wp-consent-api-js-extra
+</script>
+<script id="wp-consent-api-js" src="./wp-content/plugins/wp-consent-api/assets/js/wp-consent-api.min.js"></script>
+<script id="cmplz-cookiebanner-js-extra">
+var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"0","banner_version":"105","version":"7.6.9","store_consent":"","do_not_track_enabled":"1","consenttype":"optout","region":"eu","geoip":"1","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"./wp-json/complianz/v1/","locale":"lang=en&locale=en_US","set_cookies_on_root":"0","cookie_domain":"","current_policy_id":"57","cookie_path":"/","categories":{"statistics":"statistics","marketing":"marketing"},"tcf_active":"","placeholdertext":"Click to accept {category} cookies and enable this content","css_file":"./wp-content/uploads/complianz/css/banner-{banner_id}-{type}.css?v=105","page_links":{"eu":{"cookie-statement":{"title":"Cookie Policy ","url":"./cookie-policy-eu/"},"privacy-statement":{"title":"Privacy Statement ","url":"./privacy-statement-eu/"},"impressum":{"title":"Contact Us","url":"./contact-us/"}},"us":{"cookie-statement":{"title":"Cookie Policy ","url":"./cookie-policy-us/"},"privacy-statement":{"title":"Privacy Statement ","url":"./privacy-statement-us/"},"privacy-statement-children":{"title":"","url":"./"},"impressum":{"title":"Contact Us","url":"./contact-us/"}},"uk":{"impressum":{"title":"Contact Us","url":"./contact-us/"}},"ca":{"impressum":{"title":"Contact Us","url":"./contact-us/"}},"au":{"impressum":{"title":"Contact Us","url":"./contact-us/"}},"za":{"impressum":{"title":"Contact Us","url":"./contact-us/"}},"br":{"impressum":{"title":"Contact Us","url":"./contact-us/"}}},"tm_categories":"","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Click to accept {category} cookies and enable this content","iapi_nav":"fallback","is_cookiepolicy_page":""};
+//# sourceURL=cmplz-cookiebanner-js-extra
+</script>
+<!-- Complianz cookie-banner JS disabled for local static preview: it calls /wp-json/complianz/v1/banner which 404s and throws a JSON SyntaxError.
+    Restore by uncommenting: <script defer id="cmplz-cookiebanner-js" src="./wp-content/plugins/complianz-gdpr-premium/cookiebanner/js/complianz.min.js"></script> -->
+<script data-waitfor="maps.googleapis.com" type="text/plain" data-service="google-maps" data-category="marketing" id="cmplz-cookiebanner-js-after">
+		
+			let cmplz_activated_divi_maps = false;
+			document.addEventListener("cmplz_enable_category", function (e) {
+				if (!cmplz_activated_divi_maps && (e.detail.category==='marketing' || e.detail.service === 'google-maps') ){
+					cmplz_divi_init_map();
+				}
+			});
+
+			function cmplz_divi_init_map() {
+				if ('undefined' === typeof window.jQuery || 'undefined' === typeof window.et_pb_map_init ) {
+					setTimeout(cmplz_divi_init_map, 1000);
+				} else {
+					let map_container = jQuery(".et_pb_map_container");
+					map_container.each(function () {
+						window.et_pb_map_init(jQuery(this));
+						cmplz_activated_divi_maps = true;
+					})
+				}
+			}
+			setTimeout(cmplz_divi_init_map, 300);
+		
+
+		
+//# sourceURL=cmplz-cookiebanner-js-after
+</script>
+<script id="et-builder-modules-script-motion-js-extra">
+var et_pb_motion_elements = {"desktop":[],"tablet":[],"phone":[]};
+//# sourceURL=et-builder-modules-script-motion-js-extra
+</script>
+<script id="et-builder-modules-script-motion-js" src="./wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/motion-effects.js"></script>
+<script id="et-builder-modules-script-sticky-js-extra">
+var et_pb_sticky_elements = [];
+//# sourceURL=et-builder-modules-script-sticky-js-extra
+</script>
+<script id="et-builder-modules-script-sticky-js" src="./wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/sticky-elements.js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"./wp-includes/js/wp-emoji-release.min.js"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=./wp-includes/js/wp-emoji-loader.min.js
+</script>
+<style id="et-builder-module-design-36-cached-inline-styles">.et_pb_slide_0,.et_pb_slide_1,.et_pb_slide_2{background-color:rgba(126,190,197,0)}.et_pb_section_3.et_pb_section{padding-top:0px;padding-bottom:0px;background-color:#ffffff!important}.et_pb_text_0{padding-top:300px!important;padding-bottom:55px!important}.et_pb_row_6.et_pb_row{padding-top:100px!important;padding-top:100px}.et_pb_number_counter_0.et_pb_number_counter .percent p,.et_pb_number_counter_1.et_pb_number_counter .percent p,.et_pb_number_counter_2.et_pb_number_counter .percent p,.et_pb_number_counter_3.et_pb_number_counter .percent p,.et_pb_number_counter_5.et_pb_number_counter .percent p,.et_pb_number_counter_6.et_pb_number_counter .percent p,.et_pb_number_counter_7.et_pb_number_counter .percent p,.et_pb_number_counter_8.et_pb_number_counter .percent p,.et_pb_number_counter_9.et_pb_number_counter .percent p,.et_pb_number_counter_11.et_pb_number_counter .percent p{color:#ffffff!important}.et_pb_number_counter_0.et_pb_number_counter{padding-left:60px}.et_pb_row_7.et_pb_row{padding-top:15px!important;padding-bottom:30px!important;padding-top:15px;padding-bottom:30px}.et_pb_number_counter_3.et_pb_number_counter{padding-left:50px}.et_pb_row_9.et_pb_row{padding-right:0px!important;padding-left:0px!important;padding-right:0px;padding-left:0px}.et_pb_text_1{font-size:10px}div.et_pb_section.et_pb_section_4{background-image:url(./wp-content/uploads/2022/01/Green-Panel.jpeg)!important}.et_pb_row_13.et_pb_row,.et_pb_row_16.et_pb_row,.et_pb_row_19.et_pb_row{padding-top:0px!important;padding-right:0px!important;padding-bottom:0px!important;padding-left:0px!important;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px}.et_pb_row_13,.et_pb_row_16{padding:0!important}.et_pb_row_14.et_pb_row{padding-right:25px!important;padding-left:25px!important;margin-top:12px!important;padding-right:25px;padding-left:25px}.et_pb_blurb_3 .et_pb_main_blurb_image .et_pb_image_wrap{max-width:68%}.et_pb_blurb_4 .et_pb_main_blurb_image .et_pb_image_wrap,.et_pb_blurb_5 .et_pb_main_blurb_image .et_pb_image_wrap,.et_pb_blurb_6 .et_pb_main_blurb_image .et_pb_image_wrap{max-width:75%}.et_pb_row_15.et_pb_row{padding-right:30px!important;padding-left:30px!important;padding-right:30px;padding-left:30px}.et_pb_text_4{margin-right:30px!important;margin-left:30px!important}div.et_pb_section.et_pb_section_5{background-image:url(./wp-content/uploads/2022/01/Green-Panel.jpeg)!important}.et_pb_section_6.et_pb_section{padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px}.et_pb_section_7.et_pb_section{padding-top:0px;padding-bottom:0px;background-color:#fbb329!important}.et_pb_text_8 h1{font-size:20px}.et_pb_column_29{background-image:url(https://www.htgc.com/wp-content/uploads/2017/07/smith-look-left.png)}.et_pb_image_0{text-align:center}.et_pb_section_9.et_pb_section{padding-top:100px;padding-bottom:100px}.et_pb_row_25,body #page-container .et-db #et-boc .et-l .et_pb_row_25.et_pb_row,body.et_pb_pagebuilder_layout.single #page-container #et-boc .et-l .et_pb_row_25.et_pb_row,body.et_pb_pagebuilder_layout.single.et_full_width_page #page-container #et-boc .et-l .et_pb_row_25.et_pb_row{max-width:1200px}.et_pb_button_0,.et_pb_button_0:after{transition:all 300ms ease 0ms}.et_pb_section_10.et_pb_section{padding-top:0px;padding-bottom:0px;background-color:#f66536!important}.et_pb_row_31.et_pb_row{padding-top:120px!important;padding-bottom:115px!important;padding-top:120px;padding-bottom:115px}.et_pb_row_31,body #page-container .et-db #et-boc .et-l .et_pb_row_31.et_pb_row,body.et_pb_pagebuilder_layout.single #page-container #et-boc .et-l .et_pb_row_31.et_pb_row,body.et_pb_pagebuilder_layout.single.et_full_width_page #page-container #et-boc .et-l .et_pb_row_31.et_pb_row{max-width:1100px}.et_pb_row_31{max-width:1100px!important}.et_pb_slider .et_pb_slide_0{background-image:url(./wp-content/uploads/2022/01/man-in-snow-banner.jpeg);background-color:rgba(126,190,197,0)}.et_pb_slider .et_pb_slide_1{background-image:url(./wp-content/uploads/2022/01/man-in-wooden-bridge-banner.jpeg);background-color:rgba(126,190,197,0)}.et_pb_slider .et_pb_slide_2{background-image:url(./wp-content/uploads/2022/01/man-in-parachute-banner.jpeg);background-color:rgba(126,190,197,0)}.et_pb_tabs .et_pb_tab_0.et_pb_tab p,.et_pb_tabs .et_pb_all_tabs .et_pb_tab_0.et_pb_tab,.et_pb_tabs .et_pb_tab_1.et_pb_tab p,.et_pb_tabs .et_pb_all_tabs .et_pb_tab_1.et_pb_tab{line-height:2em}.et_pb_tabs .et_pb_tabs_controls li.et_pb_tab_0,.et_pb_tabs .et_pb_tabs_controls li.et_pb_tab_0 a,.et_pb_tabs .et_pb_tabs_controls li.et_pb_tab_1,.et_pb_tabs .et_pb_tabs_controls li.et_pb_tab_1 a{line-height:2em!important}.et_pb_text_1.et_pb_module{margin-left:auto!important;margin-right:auto!important}@media only screen and (min-width:981px){.et_pb_row_8,.et_pb_section_5{display:none!important}.et_pb_row_10,body #page-container .et-db #et-boc .et-l .et_pb_row_10.et_pb_row,body.et_pb_pagebuilder_layout.single #page-container #et-boc .et-l .et_pb_row_10.et_pb_row,body.et_pb_pagebuilder_layout.single.et_full_width_page #page-container #et-boc .et-l .et_pb_row_10.et_pb_row,.et_pb_row_19,body #page-container .et-db #et-boc .et-l .et_pb_row_19.et_pb_row,body.et_pb_pagebuilder_layout.single #page-container #et-boc .et-l .et_pb_row_19.et_pb_row,body.et_pb_pagebuilder_layout.single.et_full_width_page #page-container #et-boc .et-l .et_pb_row_19.et_pb_row{width:89%;max-width:89%}}@media only screen and (max-width:980px){.et_pb_section_3.et_pb_section{padding-top:0px;padding-bottom:15px}.et_pb_row_6.et_pb_row,.et_pb_row_7.et_pb_row{padding-top:0px!important;padding-bottom:5px!important;padding-top:0px!important;padding-bottom:5px!important}.et_pb_text_1{max-width:500px}.et_pb_row_10,body #page-container .et-db #et-boc .et-l .et_pb_row_10.et_pb_row,body.et_pb_pagebuilder_layout.single #page-container #et-boc .et-l .et_pb_row_10.et_pb_row,body.et_pb_pagebuilder_layout.single.et_full_width_page #page-container #et-boc .et-l .et_pb_row_10.et_pb_row,.et_pb_row_19,body #page-container .et-db #et-boc .et-l .et_pb_row_19.et_pb_row,body.et_pb_pagebuilder_layout.single #page-container #et-boc .et-l .et_pb_row_19.et_pb_row,body.et_pb_pagebuilder_layout.single.et_full_width_page #page-container #et-boc .et-l .et_pb_row_19.et_pb_row{width:80%;max-width:80%}.et_pb_section_4.et_pb_section,.et_pb_section_5.et_pb_section{padding-top:25px;padding-bottom:0px}.et_pb_image_0 .et_pb_image_wrap img{width:auto}.et_pb_section_9.et_pb_section{padding-top:25px;padding-bottom:20px}.et_pb_row_31.et_pb_row{padding-top:20px!important;padding-bottom:0px!important;padding-top:20px!important;padding-bottom:0px!important}}@media only screen and (min-width:768px) and (max-width:980px){.et_pb_row_6,.et_pb_row_7,.et_pb_section_5{display:none!important}}@media only screen and (max-width:767px){.et_pb_row_0.et_pb_row{padding-top:50px!important;padding-top:50px!important}.et_pb_row_6,.et_pb_row_7,.et_pb_section_4{display:none!important}.et_pb_row_9.et_pb_row{padding-top:0px!important;padding-bottom:0px!important;padding-top:0px!important;padding-bottom:0px!important}.et_pb_text_1{max-width:300px}.et_pb_image_0 .et_pb_image_wrap img{width:auto}.et_pb_section_9.et_pb_section{padding-top:25px;padding-bottom:15px}}</style></body>
+</html>
